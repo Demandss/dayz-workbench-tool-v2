@@ -21,7 +21,7 @@ dependencies {
     api(libs.compose.ui)
     api(libs.compose.runtime)
     api(libs.compose.components.resources)
-    api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     api("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
 
     testImplementation(kotlin("test"))
